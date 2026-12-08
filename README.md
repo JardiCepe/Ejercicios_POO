@@ -70,17 +70,3 @@ Los paquetes dentro de [`src/`](src) están organizados por **Progreso** y **Sem
 | Semana 13 | Usuario duplicado | Casa (SW-E1) | [`progreso3.s13_casa_e1_usuario_duplicado`](src/progreso3/s13_casa_e1_usuario_duplicado) |
 | Semana 13 | Dependencia inexistente | Casa (SW-E2) | [`progreso3.s13_casa_e2_dependencia_inexistente`](src/progreso3/s13_casa_e2_dependencia_inexistente) |
 | Semana 13 | Configuración inválida | Casa (SW-E3) | [`progreso3.s13_casa_e3_configuracion_invalida`](src/progreso3/s13_casa_e3_configuracion_invalida) |
-
----
-
-## Cómo ejecutar
-
-1. Clonar el repositorio y abrir la carpeta raíz en **IntelliJ IDEA** (detecta el proyecto mediante `PracticasPOO.iml`).
-2. Abrir la clase `Main.java` (o `MainTienda.java` en `s05_practica_appstore`) dentro del paquete que se quiera probar y ejecutarla.
-
-Si se prefiere compilar desde consola (desde la raíz del proyecto):
-
-```bash
-javac -encoding UTF-8 -d out/production/PracticasPOO (Get-ChildItem -Recurse src/*.java)
-java -cp out/production/PracticasPOO progreso3.s12_casa_p1_empleados.Main
-```
